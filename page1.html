@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apshara's Blossom | Page 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-black text-white">
+    <custom-navbar current-page="1"></custom-navbar>
+    
+    <main class="min-h-screen flex flex-col items-center justify-center p-8 relative overflow-hidden">
+        <!-- Floral decoration -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-20 z-0">
+            <img src="http://static.photos/nature/1200x630/42" alt="floral background" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="relative z-10 text-center max-w-3xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-pink-300">Dear Apshara</h1>
+            <p class="text-xl md:text-2xl mb-8 leading-relaxed">
+                Ab kya kahu yaar main tere🫵🏻 baare mein...
+                <p class="text-xl md:text-2xl mb-8 leading-relaxed">  
+                    (phir bhi tum tum ho yaar( ͡• ͜ʖ ͡• )...)
+            </p>
+            <div class="flex justify-center">
+                <a href="page2.html" class="bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 flex items-center">
+                    Begin the Journey <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <custom-footer></custom-footer>
+    <script>feather.replace();</script>
+</body>
+</html>

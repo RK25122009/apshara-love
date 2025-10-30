@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apshara's Blossom | Page 3</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-black text-white">
+    <custom-navbar current-page="3"></custom-navbar>
+    
+    <main class="min-h-screen flex flex-col items-center justify-center p-8 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-20 z-0">
+            <img src="http://static.photos/nature/1200x630/44" alt="floral background" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="relative z-10 text-center max-w-3xl">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6 text-blue-300">Your Look</h2>
+            <div class="mb-8">
+                <i data-feather="heart" class="w-16 h-16 text-red-400 mx-auto"></i>
+            </div>
+            <p class="text-xl md:text-2xl mb-8 leading-relaxed">
+                Kya bataun ab ki tum kaisi lagti ho, yaar tum bahut pyaari(✿◡‿◡) hoo 2 shabd me bolun to "Ekdam Mast👌🏻"
+            </p>
+            <p class="text-xl md:text-2xl mb-8 leading-relaxed">(Sach mee,Bahut pyaari💝 ho yaar tum...)</p>
+            <div class="flex justify-between w-full max-w-md mx-auto">
+                <a href="page2.html" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 flex items-center">
+                    <i data-feather="arrow-left" class="mr-2"></i> Back
+                </a>
+                <a href="page4.html" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 flex items-center">
+                    Next <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <custom-footer></custom-footer>
+    <script>feather.replace();</script>
+</body>
+</html>
